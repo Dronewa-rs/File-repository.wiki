@@ -1,0 +1,1 @@
+Navigate wiki pages on the right hand side.
